@@ -1,19 +1,18 @@
-// import express from "express";
+import express from "express";
 import { userRoutes } from "./routes/users.route.js";
 // import connectDatabase from "./database/database.js";
-// import cors from "cors"
+import cors from "cors"
 import { tasksRoute } from "./routes/tasks.route.js";
 // import dotenv from "dotenv";
 import cors from 'cors';
 import express from 'express';
-const app = express();
 import mongoose from 'mongoose';
 import { companyRoutes } from "./routes/company.route.js";
 import path from "path";
 
 
-// const app = express();
-// app.use(express.json());
+const app = express();
+app.use(express.json());
 
 // connectDatabase()
 
@@ -25,12 +24,12 @@ import path from "path";
 //     console.log(`server running at ${PORT}`)
 // });
 
-// const allowedOrigins = [
-//      "http://localhost:5173"
-// ]
-// app.use(cors({
-//     origin : allowedOrigins
-// }))
+const allowedOrigins = [
+     "http://localhost:5173"
+]
+app.use(cors({
+    origin : allowedOrigins
+}))
 
 // app.get('/' , (req,res)=>{
 //     res.send("welcome to root route")
