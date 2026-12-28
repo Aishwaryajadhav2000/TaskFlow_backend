@@ -4,8 +4,6 @@ import { userRoutes } from "./routes/users.route.js";
 import cors from "cors"
 import { tasksRoute } from "./routes/tasks.route.js";
 // import dotenv from "dotenv";
-import cors from 'cors';
-import express from 'express';
 import mongoose from 'mongoose';
 import { companyRoutes } from "./routes/company.route.js";
 import path from "path";
@@ -25,7 +23,7 @@ app.use(express.json());
 // });
 
 const allowedOrigins = [
-     "http://localhost:5173"
+     "http://localhost:5173" , "https://task-flow-eta-jet.vercel.app/"
 ]
 app.use(cors({
     origin : allowedOrigins
