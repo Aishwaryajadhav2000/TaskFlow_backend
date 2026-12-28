@@ -23,7 +23,7 @@ app.use(express.json());
 // });
 
 const allowedOrigins = [
-     "http://localhost:5173" , "https://task-flow-eta-jet.vercel.app/"
+     "http://localhost:5173" , "https://task-flow-eta-jet.vercel.app"
 ]
 app.use(cors({
     origin : allowedOrigins
